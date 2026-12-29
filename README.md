@@ -184,6 +184,11 @@ Implementations of the Zakat, Tax and Customs Authority (ZATCA) e-invoicing requ
 - [itsystematic/optima_zatca](https://github.com/itsystematic/optima_zatca) - ERPNext/Frappe app for ZATCA Phase 1 and Phase 2: CSR and token onboarding, compliance checks, clearance and reporting, from a Saudi ERPNext company. `MIT` · Python
 - [lavaloon-eg/ksa_compliance](https://github.com/lavaloon-eg/ksa_compliance) - KSA e-invoicing compliance app for ERPNext/Frappe. `AGPL-3.0` · Python
 - [mabaega/ZatcaPython](https://github.com/mabaega/ZatcaPython) - Python example of ZATCA Phase 2 clearance and reporting integration. `No licence` · Python
+- [matheel-app/matheel-flutter](https://github.com/matheel-app/matheel-flutter) - Flutter widgets that decode the QR code of Saudi ZATCA (Fatoora) invoices and show a bilingual invoice card. `MIT` · Dart
+- [matheel-app/matheel-node](https://github.com/matheel-app/matheel-node) - Node.js client for the hosted Matheel API, which signs and files Saudi ZATCA Phase 2 e-invoices. `MIT` · JavaScript
+- [matheel-app/matheel-php](https://github.com/matheel-app/matheel-php) - PHP client for the hosted Matheel API, which signs and files Saudi ZATCA Phase 2 e-invoices. `MIT` · PHP
+- [matheel-app/matheel-python](https://github.com/matheel-app/matheel-python) - Python client for the hosted Matheel API, which signs and files Saudi ZATCA Phase 2 e-invoices. `MIT` · Python
+- [matheel-app/zatca-rules](https://github.com/matheel-app/zatca-rules) - Saudi ZATCA e-invoicing validation rules explained in Arabic and English, with sample invoices and a local validator. `CC-BY-4.0` · Data
 - [me-zo/e_invoice_qrcode_reader](https://github.com/me-zo/e_invoice_qrcode_reader) - Flutter app that scans and decodes KSA ZATCA e-invoice QR codes. `No licence` · Dart · **Unmaintained** (last push 2022-06)
 - [mrsool/zatca](https://github.com/mrsool/zatca) - Ruby library for generating ZATCA e-invoices and QR codes and submitting them to ZATCA. `MIT` · Ruby · **Unmaintained** (last push 2024-02)
 - [prgayman/laravel-zatca](https://github.com/prgayman/laravel-zatca) - Laravel package that generates and signs the ZATCA e-invoicing QR code. `MIT` · PHP · **Unmaintained** (last push 2023-02)
